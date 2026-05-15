@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nammahomestay.ui.home.HomeFragment"
+        android:label="My Home">
+        <action
+            android:id="@+id/action_home_to_editProfile"
+            app:destination="@id/editProfileFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dailyMenuFragment"
+        android:name="com.nammahomestay.ui.menu.DailyMenuFragment"
+        android:label="Today's Menu" />
+
+    <fragment
+        android:id="@+id/inquiryFragment"
+        android:name="com.nammahomestay.ui.inquiry.InquiryFragment"
+        android:label="Inquiries" />
+
+    <fragment
+        android:id="@+id/localGuideFragment"
+        android:name="com.nammahomestay.ui.guide.LocalGuideFragment"
+        android:label="Local Guide" />
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.nammahomestay.ui.profile.EditProfileFragment"
+        android:label="Edit Profile" />
+
+</navigation>

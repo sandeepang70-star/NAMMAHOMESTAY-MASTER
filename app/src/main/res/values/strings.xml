@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Namma HomeStay</string>
+    <string name="tab_home">My Home</string>
+    <string name="tab_menu">Today\'s Menu</string>
+    <string name="tab_inquiry">Inquiries</string>
+    <string name="tab_guide">Local Guide</string>
+    <string name="empty_menu">No dishes today.\nTap + to add today\'s specials!</string>
+    <string name="empty_inquiry">No inquiries yet.\nShare your profile to get bookings!</string>
+    <string name="empty_spots">No secret spots added.\nTap + to add nearby attractions!</string>
+    <string name="verification_checklist">Verification Checklist</string>
+    <string name="lbl_clean">Clean Rooms &amp; Premises</string>
+    <string name="lbl_water">Safe Drinking Water</string>
+    <string name="lbl_toilet">Clean Toilet Available</string>
+    <string name="lbl_wifi">Wi-Fi Available</string>
+    <string name="lbl_family">Family Friendly</string>
+</resources>

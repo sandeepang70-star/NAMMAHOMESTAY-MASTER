@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Earthy Palette -->
+    <color name="primary">#C8611A</color>
+    <color name="primary_dark">#9E4A0D</color>
+    <color name="primary_light">#F0935A</color>
+    <color name="secondary">#4E8B44</color>
+    <color name="secondary_light">#7ABD70</color>
+    <color name="accent_gold">#D4A017</color>
+
+    <color name="bg_warm">#FFF8F0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#2C1A0E</color>
+    <color name="text_secondary">#6B4423</color>
+    <color name="text_hint">#A0887A</color>
+    <color name="divider">#F0E0D0</color>
+
+    <color name="veg_green">#2E7D32</color>
+    <color name="nonveg_red">#C62828</color>
+    <color name="unread_dot">#F44336</color>
+    <color name="verified_badge">#1565C0</color>
+
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="shadow_color">#20000000</color>
+</resources>
